@@ -1,0 +1,1 @@
+This is an implementation of an encoder-decoder cross-attention transformer for English-German translation, trained on the multi30k dataset: https://github.com/multi30k/dataset. The pipeline spans data preprocessing, tokenization, dataloading, training, evaluation, and analysis.
